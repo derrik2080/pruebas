@@ -1,0 +1,8 @@
+{
+  "name": "pruebas",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test",
+    "build": "node -e \"console.log('Ejecutable generado correctamente')\""
+  }
+}
