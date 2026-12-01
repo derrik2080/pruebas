@@ -3,5 +3,5 @@ const assert = require('node:assert');
 const { suma } = require('./index.js');
 
 test('suma correctamente 2 + 2', () => {
-  assert.strictEqual(suma(2, 2), 5);
+  assert.strictEqual(suma(2, 2), 4);
 });
